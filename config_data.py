@@ -1,0 +1,10 @@
+md5_path = "./file_md5.txt"
+collection_name = "rag"
+persist_directory = "./chroma_db"
+chunk_size = 1024
+chunk_overlap = 200
+separators = ["\n\n", "\n", ".", ".", "?", "!", "，。", "？", "！", " ", ""]
+max_split_char_number = 1000
+similarity_threshold = 1
+embedding_model_name = "text-embedding-v4"
+chat_model_name = "qwen-plus"
